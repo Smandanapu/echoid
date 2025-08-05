@@ -1,3 +1,11 @@
+node_modules/
+.env
+dist/
+.vite/
+*.sqlite
+*.log
+
+
 # Logs
 logs
 *.log
